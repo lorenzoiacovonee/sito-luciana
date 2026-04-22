@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="it">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Luciana Virna Scalone | Ricercatrice e Mentore</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "brand-bg": "#F5F2ED", /* Bianco panna / beige chiaro caldo */
+                        "brand-bg-alt": "#EBE7E0",
+                        "brand-text-dark": "#2A2A2A", /* Grigio antracite scuro / nero morbido */
+                        "brand-text-muted": "#555555",
+                        "brand-btn": "#1A3027", /* Verde salvia molto scuro */
+                        "brand-btn-hover": "#11221B",
+                        "brand-gold": "#D4AF37" /* Giallo / Oro per l'icona */
+                    },
+                    fontFamily: {
+                        "sans": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-brand-bg text-brand-text-dark font-sans min-h-screen flex flex-col antialiased">
+
+    <header
+        class="fixed top-0 w-full z-50 bg-brand-bg/90 backdrop-blur-md border-b border-brand-text-dark/5 transition-all duration-300">
+        <div class="flex justify-between items-center w-full px-6 md:px-16 py-6 max-w-[1920px] mx-auto">
+            <a class="font-serif text-[1.25rem] tracking-[0.1em] text-brand-text-dark" href="#">
+                LUCIANA VIRNA SCALONE
+            </a>
+            <nav class="hidden md:flex gap-12 items-center">
+                <a class="text-brand-text-muted font-sans tracking-widest text-[0.75rem] uppercase hover:text-brand-text-dark transition-colors duration-300"
+                    href="#">Il Metodo</a>
+                <a class="text-brand-text-muted font-sans tracking-widest text-[0.75rem] uppercase hover:text-brand-text-dark transition-colors duration-300"
+                    href="#">Chi Sono</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button
+                    class="font-serif text-[0.875rem] tracking-tight uppercase text-brand-text-dark hover:text-brand-btn transition-colors duration-300 hidden md:block border-b border-transparent hover:border-brand-text-dark pb-1">
+                    Inizia ora
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- HERO SECTION -->
+        <!-- HERO SECTION -->
+        <section class="relative w-full bg-[#fdfbf9] min-h-screen flex flex-col md:flex-row">
+            
+            <div class="w-full h-[50vh] min-h-[400px] md:hidden">
+                <img src="IMG_7308.jpg" alt="Luciana Virna Scalone" class="w-full h-full object-cover object-top">
+            </div>
+
+            <div class="hidden md:block absolute inset-0 z-0">
+                <img src="IMG_7308.jpg" alt="Luciana Virna Scalone" class="w-full h-full object-cover object-right">
+            </div>
+
+            <div class="relative z-10 w-full md:w-[55%] lg:w-[45%] flex flex-col justify-center px-6 py-16 sm:px-12 md:px-16 lg:px-24 bg-[#fdfbf9] md:bg-transparent md:bg-gradient-to-r md:from-[#fdfbf9] md:via-[#fdfbf9]/95 md:to-transparent min-h-[50vh] md:min-h-screen">
+                
+                <div class="max-w-xl mx-auto md:mx-0 text-center md:text-left">
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-[#001114] leading-[1.1] mb-5">
+                        A volte non è la vita a essere difficile.
+                    </h1>
+                    
+                    <p class="font-sans text-xl sm:text-2xl text-[#001114] font-semibold mb-6">
+                        È la tua versione attuale che è diventata stretta.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8 text-left md:text-left">
+                        <p class="font-sans text-base sm:text-lg text-gray-800 leading-relaxed">
+                            Se ti capita di pensarla così, non stai “esagerando”. Stai percependo una cosa semplice: stai cambiando.
+                        </p>
+                        <p class="font-sans text-base sm:text-lg text-gray-700 leading-relaxed">
+                            Io sono Luciana Virna Scalone. Ricercatrice e Mentore. Lavoro con persone che hanno già costruito qualcosa e ora sentono che la prossima fase non può essere improvvisata.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col items-center md:items-start">
+                        <a href="#" class="inline-flex items-center gap-3 bg-[#1b4332] text-white px-8 py-4 rounded-full font-sans text-sm uppercase tracking-[0.1em] hover:bg-[#081c15] transition-all shadow-lg">
+                            Prenota il Colloquio
+                            <span class="material-symbols-outlined text-[#e9c46a] text-xl">arrow_forward</span>
+                        </a>
+                        <p class="text-xs italic text-gray-600 mt-4 font-medium">Se non sono la persona giusta per te, te lo dico. Subito.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- QUOTE SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 bg-brand-bg-alt text-brand-text-dark border-t border-brand-text-dark/5">
+            <div class="max-w-4xl mx-auto text-center">
+                <blockquote class="font-serif text-[2rem] md:text-[3rem] italic mb-8 leading-tight">
+                    "C’è un punto in cui la mente cerca di “aggiustare” la vita. E c’è un punto in cui la vita fa una
+                    domanda diversa."
+                </blockquote>
+                <p
+                    class="font-sans text-[1.125rem] md:text-[1.25rem] text-brand-text-muted max-w-2xl mx-auto leading-relaxed">
+                    Qual è il prezzo che stai pagando per restare uguale? E qual è il prezzo — spesso più spaventoso, ma
+                    più fertile — di diventare ciò che sei già.<br><br>
+                    Se questa domanda ti tocca, non è filosofia. È il tuo tempo che bussa.
+                </p>
+            </div>
+        </section>
+
+        <!-- QUANDO CAPITA SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 max-w-[1920px] mx-auto bg-brand-bg border-t border-brand-text-dark/5">
+            <div class="mb-16">
+                <h2 class="font-serif text-[2rem] md:text-[2.5rem] text-brand-text-dark text-center mb-4">Quando capita
+                    (e come lo riconosci)</h2>
+                <p class="text-center text-brand-text-muted font-sans text-[1.125rem]">Di solito succede in uno di
+                    questi modi:</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-24 max-w-5xl mx-auto">
+                <div class="border-t border-brand-text-dark/20 pt-8">
+                    <h3 class="font-serif text-[1.5rem] font-semibold mb-4 text-brand-text-dark">1) Un evento che sposta
+                        tutto</h3>
+                    <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">
+                        Una crisi, una rottura, un cambio improvviso. Qualcosa che obbliga a rivedere la mappa.
+                    </p>
+                </div>
+                <div class="border-t border-brand-text-dark/20 pt-8">
+                    <h3 class="font-serif text-[1.5rem] font-semibold mb-4 text-brand-text-dark">2) Una normalità che
+                        non regge più</h3>
+                    <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">
+                        Non c’è “nulla di male”, eppure dentro cresce una stanchezza sottile: non sopporti più la
+                        versione di te che “funziona” ma non vive.
+                    </p>
+                </div>
+            </div>
+            <div class="mt-20 text-center">
+                <p class="font-sans text-[1.125rem] md:text-[1.25rem] font-medium text-brand-text-dark leading-relaxed">
+                    In entrambi i casi, l’errore più comune è questo:<br>provare a risolvere con gli stessi strumenti
+                    che ti hanno portato fin qui.
+                </p>
+            </div>
+        </section>
+
+        <!-- COSA CAMBIA SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 max-w-[1920px] mx-auto bg-brand-bg-alt border-t border-brand-text-dark/5">
+            <div class="flex flex-col md:flex-row gap-12 md:gap-24 max-w-6xl mx-auto">
+                <div class="w-full md:w-1/3">
+                    <h2
+                        class="font-serif text-[2rem] md:text-[2.5rem] text-brand-text-dark md:sticky top-40 mb-6 leading-tight">
+                        Cosa cambia davvero, quando il lavoro è fatto bene</h2>
+                    <p class="text-brand-text-muted font-sans text-[1rem] md:text-[1.125rem] leading-relaxed md:pr-4">
+                        Non lavoro per darti una nuova storia. Lavoro per aiutarti a vedere la storia che stai già
+                        vivendo — e scegliere. Quando si interviene nel punto giusto, succede una cosa precisa: il
+                        cambiamento non resta confinato.</p>
+                </div>
+                <div class="w-full md:w-2/3">
+                    <ul class="flex flex-col">
+                        <li class="border-b border-brand-text-dark/10 py-6 md:py-8"><span
+                                class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">Una decisione
+                                pulita cambia il modo in cui dormi.</span></li>
+                        <li class="border-b border-brand-text-dark/10 py-6 md:py-8"><span
+                                class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">Un confine vero
+                                cambia il modo in cui lavori.</span></li>
+                        <li class="border-b border-brand-text-dark/10 py-6 md:py-8"><span
+                                class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">Una verità detta
+                                cambia il modo in cui ami.</span></li>
+                        <li class="border-b border-brand-text-dark/10 py-6 md:py-8"><span
+                                class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">Un “basta”
+                                pronunciato bene cambia il modo in cui guadagni.</span></li>
+                    </ul>
+                    <p class="mt-12 font-serif text-[1.5rem] italic text-brand-text-dark">È un effetto domino. Non per
+                        magia. Per coerenza.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- IL MIO MODO SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 bg-brand-bg text-brand-text-dark border-t border-brand-text-dark/5">
+            <div class="text-center mb-20 max-w-3xl mx-auto">
+                <h2 class="font-serif text-[2rem] md:text-[2.5rem] text-brand-text-dark mb-6">Il mio modo di lavorare
+                </h2>
+                <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">Io non “ti
+                    aggiusto”. E non ti intrattengo. Ti accompagno a portare alla luce ciò che già sai, ma non stai
+                    usando. Nel lavoro insieme uniamo tre livelli:</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div
+                    class="bg-brand-bg-alt p-12 flex flex-col h-full hover:shadow-md transition-shadow duration-300 border border-brand-text-dark/5">
+                    <span class="material-symbols-outlined text-[2.5rem] text-brand-text-muted mb-8">visibility</span>
+                    <h3 class="font-serif text-[1.5rem] font-semibold mb-4 text-brand-text-dark">Chiarezza</h3>
+                    <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted mt-auto leading-relaxed">
+                        Vedere cosa sta accadendo davvero (non cosa “dovrebbe” accadere).</p>
+                </div>
+                <div
+                    class="bg-brand-bg-alt p-12 flex flex-col h-full hover:shadow-md transition-shadow duration-300 border border-brand-text-dark/5">
+                    <span class="material-symbols-outlined text-[2.5rem] text-brand-text-muted mb-8">lock_open</span>
+                    <h3 class="font-serif text-[1.5rem] font-semibold mb-4 text-brand-text-dark">Liberazione</h3>
+                    <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted mt-auto leading-relaxed">
+                        Sciogliere ciò che ti tiene fermo: schemi, paure intelligenti, compromessi non più sostenibili.
+                    </p>
+                </div>
+                <div
+                    class="bg-brand-bg-alt p-12 flex flex-col h-full hover:shadow-md transition-shadow duration-300 border border-brand-text-dark/5">
+                    <span class="material-symbols-outlined text-[2.5rem] text-brand-text-muted mb-8">architecture</span>
+                    <h3 class="font-serif text-[1.5rem] font-semibold mb-4 text-brand-text-dark">Manifestazione</h3>
+                    <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted mt-auto leading-relaxed">
+                        Tradurre consapevolezza in scelte, e scelte in risultati che resistono nel tempo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CON CHI FUNZIONA SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 max-w-[1920px] mx-auto bg-brand-bg-alt border-t border-brand-text-dark/5">
+            <h2 class="font-serif text-[2rem] md:text-[3rem] text-brand-text-dark text-center mb-24">Con chi funziona (e
+                con chi no)</h2>
+            <div class="flex flex-col md:flex-row gap-16 md:gap-0 max-w-5xl mx-auto">
+                <div class="w-full md:w-1/2 md:pr-16 md:border-r border-brand-text-dark/20">
+                    <h3
+                        class="font-sans text-[0.875rem] font-semibold text-brand-text-dark mb-12 uppercase tracking-widest text-center md:text-left">
+                        Questo spazio è per te se:
+                    </h3>
+                    <ul class="space-y-8">
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-btn mt-1">check</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-dark leading-relaxed">Sei
+                                disposto a guardarti senza raccontartela</span></li>
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-btn mt-1">check</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-dark leading-relaxed">Vuoi
+                                risultati reali, non frasi brillanti</span></li>
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-btn mt-1">check</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-dark leading-relaxed">Senti
+                                che la tua leadership chiede forma</span></li>
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-btn mt-1">check</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-dark leading-relaxed">Preferisci
+                                un “no” onesto a un “sì” venduto bene</span></li>
+                    </ul>
+                </div>
+                <div class="w-full md:w-1/2 md:pl-16">
+                    <h3
+                        class="font-sans text-[0.875rem] font-semibold text-brand-text-muted mb-12 uppercase tracking-widest text-center md:text-left opacity-80">
+                        Non è per te se:
+                    </h3>
+                    <ul class="space-y-8 opacity-80">
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-text-muted mt-1">close</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">Vuoi
+                                delegare la responsabilità della tua vita</span></li>
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-text-muted mt-1">close</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">Cerchi
+                                una soluzione rapida per non attraversare nulla</span></li>
+                        <li class="flex items-start gap-4"><span
+                                class="material-symbols-outlined text-brand-text-muted mt-1">close</span><span
+                                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">Vuoi
+                                restare nel comfort… ma ottenere un futuro diverso</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-24 text-center max-w-2xl mx-auto">
+                <p class="font-serif text-[1.25rem] md:text-[1.5rem] italic text-brand-text-dark">Io scelgo poche
+                    persone. Le persone giuste. Perché il lavoro, quando è giusto, è potente. E non si fa a metà.</p>
+            </div>
+        </section>
+
+        <!-- DA DOVE SI INIZIA SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 max-w-[1920px] mx-auto bg-brand-bg border-t border-brand-text-dark/5">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-[2rem] md:text-[2.5rem] text-brand-text-dark mb-6 text-center">Da dove si
+                    inizia</h2>
+                <p class="text-center mb-20 text-brand-text-muted font-sans text-[1rem] md:text-[1.125rem]">Non devi
+                    decidere tutto adesso. Devi solo iniziare bene.</p>
+
+                <div class="space-y-12 mb-20">
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-8 items-start">
+                        <div
+                            class="flex items-center justify-center w-14 h-14 rounded-full border border-brand-text-dark/20 bg-brand-bg text-brand-text-dark font-sans text-[0.875rem] tracking-widest shrink-0 shadow-sm">
+                            01</div>
+                        <div class="pt-2">
+                            <h3 class="font-serif text-[1.5rem] font-semibold mb-3 text-brand-text-dark">Colloquio di
+                                Valutazione</h3>
+                            <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">
+                                Mettiamo a fuoco il tuo momento: cosa è vivo, cosa è morto, cosa è rimasto sospeso.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-8 items-start">
+                        <div
+                            class="flex items-center justify-center w-14 h-14 rounded-full border border-brand-text-dark/20 bg-brand-bg text-brand-text-dark font-sans text-[0.875rem] tracking-widest shrink-0 shadow-sm">
+                            02</div>
+                        <div class="pt-2">
+                            <h3 class="font-serif text-[1.5rem] font-semibold mb-3 text-brand-text-dark">Direzione</h3>
+                            <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">
+                                Individuiamo la priorità reale: quella che, se affrontata, sblocca il resto.</p>
+                        </div>
+                    </div>
+                    <div class="flex flex-col md:flex-row gap-6 md:gap-8 items-start">
+                        <div
+                            class="flex items-center justify-center w-14 h-14 rounded-full border border-brand-text-dark/20 bg-brand-bg text-brand-text-dark font-sans text-[0.875rem] tracking-widest shrink-0 shadow-sm">
+                            03</div>
+                        <div class="pt-2">
+                            <h3 class="font-serif text-[1.5rem] font-semibold mb-3 text-brand-text-dark">Lavoro guidato
+                            </h3>
+                            <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed">Se
+                                siamo un match, definiamo la forma più coerente per te: mirata, continuativa, o
+                                profonda. Non in base a “quanto vuoi”, ma a quanto vuoi reggere.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center flex flex-col items-center">
+                    <button
+                        class="bg-brand-btn text-white hover:bg-brand-btn-hover transition-colors px-6 md:px-8 py-4 md:py-5 rounded-full font-sans text-[0.875rem] font-medium uppercase tracking-[0.1em] flex items-center justify-center gap-3 w-full md:w-auto shadow-lg mb-4">
+                        Prenota il Colloquio
+                        <span class="material-symbols-outlined text-brand-gold text-[1.25rem]">arrow_forward</span>
+                    </button>
+                    <span class="text-[0.875rem] italic text-brand-text-muted">Ti dico con chiarezza se e come posso
+                        aiutarti.</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- COME POSSIAMO LAVORARE INSIEME -->
+        <section class="py-24 md:py-32 px-6 md:px-16 max-w-4xl mx-auto bg-brand-bg border-t border-brand-text-dark/5">
+            <h2 class="font-serif text-[2rem] md:text-[2.5rem] text-brand-text-dark mb-8 text-center md:text-left">Come
+                possiamo lavorare insieme</h2>
+            <p
+                class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted mb-16 leading-relaxed text-center md:text-left">
+                Non troverai un elenco di “prodotti” da scegliere da solo. Perché quando sei su una soglia, la scelta
+                migliore non è quella più seducente: è quella più precisa.<br><br>
+                Io lavoro con forme diverse, calibrate su tre cose: la fase in cui ti trovi, il nodo che va sciolto, il
+                livello di cambiamento che vuoi rendere stabile.
+            </p>
+            <ul class="space-y-8 mb-16 border-t border-brand-text-dark/20 pt-10">
+                <li class="border-b border-brand-text-dark/10 pb-8">
+                    <h4 class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">— A volte serve un
+                        intervento breve per fare ordine e decidere.</h4>
+                </li>
+                <li class="border-b border-brand-text-dark/10 pb-8">
+                    <h4 class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">— A volte serve un
+                        accompagnamento per attraversare un cambio di identità senza ricadere.</h4>
+                </li>
+                <li class="border-b border-brand-text-dark/10 pb-8">
+                    <h4 class="font-serif text-[1.25rem] md:text-[1.5rem] text-brand-text-dark">— A volte serve un
+                        lavoro profondo per chi vuole cambiare stile di vita, non solo “migliorarlo”.</h4>
+                </li>
+            </ul>
+            <div class="flex flex-col items-center md:items-start">
+                <p class="font-serif text-[1.125rem] italic text-brand-text-dark mb-8">Nel colloquio ti dirò: se posso
+                    aiutarti, come, e con quale intensità.</p>
+                <button
+                    class="border border-brand-btn text-brand-btn hover:bg-brand-btn hover:text-white transition-colors px-8 py-4 rounded-full font-sans text-[0.875rem] font-medium uppercase tracking-[0.1em]">
+                    Scopri come lavoro
+                </button>
+            </div>
+        </section>
+
+        <!-- CHI SONO SECTION -->
+        <section
+            class="py-24 md:py-32 px-6 md:px-16 max-w-[1920px] mx-auto bg-brand-bg-alt border-t border-brand-text-dark/5">
+            <div class="flex flex-col md:flex-row gap-12 md:gap-24 items-center max-w-6xl mx-auto">
+                <div class="w-full md:w-5/12">
+                    <div
+                        class="aspect-[3/4] w-full max-w-md mx-auto bg-brand-bg flex items-center justify-center border border-brand-text-dark/10 shadow-sm">
+                        <p class="text-brand-text-muted text-sm italic font-sans">Spazio per foto ritratto</p>
+                    </div>
+                </div>
+                <div class="w-full md:w-7/12 pt-12 md:pt-0">
+                    <h2 class="font-serif text-[2.5rem] md:text-[3rem] text-brand-text-dark mb-8">Chi sono</h2>
+                    <p
+                        class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted mb-6 leading-relaxed max-w-2xl">
+                        Sono stata una ricercatrice: so cosa significa misurare, verificare, non accontentarsi di
+                        impressioni. Poi la vita mi ha chiesto un’altra competenza: non solo capire, ma cambiare.
+                    </p>
+                    <p class="font-sans text-[1rem] md:text-[1.125rem] text-brand-text-muted leading-relaxed max-w-2xl">
+                        Oggi faccio questo: aiuto uomini e donne a trasformare un passaggio delicato in una nuova forma
+                        di vita, più libera e più vera. Senza romanticismi. Senza autoinganni.
+                    </p>
+                    <a href="#"
+                        class="inline-block mt-10 border-b border-brand-text-dark text-brand-text-dark pb-1 font-sans text-[0.875rem] uppercase tracking-widest hover:opacity-70 transition-opacity font-medium">
+                        Leggi la mia storia
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER CTA -->
+        <section class="bg-brand-btn text-white py-32 px-6 md:px-16 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="font-serif text-[2rem] md:text-[3rem] mb-8 leading-tight text-white">
+                    Se questa pagina ti ha disturbato in modo “buono”, forse è il segnale più affidabile.
+                </h2>
+                <p class="font-sans text-[1.125rem] md:text-[1.25rem] mb-12 opacity-90 font-light">
+                    Non serve convincerti. Serve un primo passo sobrio.
+                </p>
+                <button
+                    class="bg-brand-gold text-brand-btn hover:bg-[#c9a330] transition-colors px-8 md:px-12 py-5 rounded-full font-sans text-[0.875rem] font-medium uppercase tracking-[0.1em] mb-6 shadow-lg">
+                    Prenota il Colloquio di Valutazione
+                </button>
+                <p class="font-sans text-[0.875rem] italic opacity-80 mt-4">
+                    Poche persone. Giuste. Lavoro profondo. Risultati che restano.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-bg w-full border-t border-brand-text-dark/10">
+        <div
+            class="flex flex-col md:flex-row justify-between items-start md:items-center w-full px-6 md:px-16 py-12 max-w-[1920px] mx-auto">
+            <div class="flex flex-col gap-2">
+                <span class="font-serif italic text-[1.125rem] text-brand-text-dark">Luciana Virna Scalone</span>
+                <span class="font-sans text-[0.75rem] tracking-widest uppercase text-brand-text-muted">© 2024 Tutti i
+                    diritti riservati.</span>
+            </div>
+            <div class="flex flex-col md:flex-row gap-6 mt-8 md:mt-0">
+                <a class="font-sans text-[0.75rem] tracking-widest uppercase text-brand-text-muted hover:text-brand-text-dark transition-all underline decoration-1 underline-offset-4"
+                    href="#">Privacy Policy</a>
+                <a class="font-sans text-[0.75rem] tracking-widest uppercase text-brand-text-muted hover:text-brand-text-dark transition-all underline decoration-1 underline-offset-4"
+                    href="#">Contatti</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
