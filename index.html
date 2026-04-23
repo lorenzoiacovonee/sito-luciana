@@ -66,20 +66,16 @@
 
     <main class="flex-grow">
         <!-- HERO SECTION -->
-        <!-- HERO SECTION -->
-        <section class="relative w-full bg-[#fdfbf9] min-h-screen flex flex-col md:flex-row">
+        <section class="w-full bg-[#fdfbf9] min-h-screen flex flex-col md:flex-row">
             
-            <div class="w-full h-[50vh] min-h-[400px] md:hidden">
+            <!-- Immagine: Sopra su mobile, Destra su desktop -->
+            <div class="w-full md:w-1/2 h-[50vh] md:h-screen order-1 md:order-2">
                 <img src="IMG_7308.jpg" alt="Luciana Virna Scalone" class="w-full h-full object-cover object-top">
             </div>
 
-            <div class="hidden md:block absolute inset-0 z-0">
-                <img src="IMG_7308.jpg" alt="Luciana Virna Scalone" class="w-full h-full object-cover object-right">
-            </div>
-
-            <div class="relative z-10 w-full md:w-[55%] lg:w-[45%] flex flex-col justify-center px-6 py-16 sm:px-12 md:px-16 lg:px-24 bg-[#fdfbf9] md:bg-transparent md:bg-gradient-to-r md:from-[#fdfbf9] md:via-[#fdfbf9]/95 md:to-transparent min-h-[50vh] md:min-h-screen">
-                
-                <div class="max-w-xl mx-auto md:mx-0 text-center md:text-left">
+            <!-- Testo: Sotto su mobile, Sinistra su desktop -->
+            <div class="w-full md:w-1/2 flex flex-col justify-center items-center md:items-start text-center md:text-left px-6 py-16 sm:px-12 md:px-16 lg:px-24 order-2 md:order-1">
+                <div class="max-w-xl">
                     <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-[#001114] leading-[1.1] mb-5">
                         A volte non è la vita a essere difficile.
                     </h1>
@@ -88,7 +84,7 @@
                         È la tua versione attuale che è diventata stretta.
                     </p>
                     
-                    <div class="space-y-4 mb-8 text-left md:text-left">
+                    <div class="space-y-4 mb-8 text-left">
                         <p class="font-sans text-base sm:text-lg text-gray-800 leading-relaxed">
                             Se ti capita di pensarla così, non stai “esagerando”. Stai percependo una cosa semplice: stai cambiando.
                         </p>
@@ -105,7 +101,6 @@
                         <p class="text-xs italic text-gray-600 mt-4 font-medium">Se non sono la persona giusta per te, te lo dico. Subito.</p>
                     </div>
                 </div>
-
             </div>
 
         </section>
